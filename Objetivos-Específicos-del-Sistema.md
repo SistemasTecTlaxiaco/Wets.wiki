@@ -1,4 +1,4 @@
-## ⚙️ Objetivos Específicos
+## Objetivos Específicos
 
 | Nº | Objetivo Específico | Descripción |
 |----|----------------------|--------------|
